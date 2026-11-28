@@ -175,6 +175,10 @@ PC2's cable carried exactly one frame of the conversation: PC1's ARP request, se
 
 *Figure 5-12  R1's link: all echo requests (ttl=64) and replies (ttl=255)*
 
+> **Note**
+>
+> This capture shows six echo requests and six replies (seq 1 to 6) because the ping was repeated while the capture was running. Example 5-6 sends three; each one produces the same request and reply pair shown here.
+
 ![Figure 5-13  An echo request: PC1's MAC to R1's MAC, inside it PC1's IP to R1's IP](../images/fig-05-15.png)
 
 *Figure 5-13  An echo request: PC1's MAC to R1's MAC, inside it PC1's IP to R1's IP*
